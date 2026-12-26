@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/henrywhitaker3/windowframe/v2 v2.7.7
 	github.com/italypaleale/francis v0.4.0
-	github.com/oapi-codegen/runtime v1.10.0
+	github.com/oapi-codegen/runtime v1.10.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sosodev/duration v1.4.0
 	github.com/stretchr/testify v1.12.1
